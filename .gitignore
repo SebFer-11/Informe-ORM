@@ -1,0 +1,16 @@
+# Visual Studio + .NET ignore list
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.db
+*.log
+*.vsidx
+
+# Build outputs
+*.dll
+*.exe
+*.pdb
